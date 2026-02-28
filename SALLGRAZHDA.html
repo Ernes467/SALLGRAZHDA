@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sallagrazhdë | Historia dhe Monografia e Plotë</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #1a1a1a;
+            --text-gold: #c5a059;
+            --text-light: #e0e0e0;
+            --border-color: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Lora', serif; 
+            background-color: var(--primary-bg); 
+            color: var(--text-light); 
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigimi */
+        nav {
+            padding: 25px 10%;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(26, 26, 26, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-logo { font-family: 'Cinzel', serif; color: var(--text-gold); font-size: 22px; letter-spacing: 2px; }
+        .nav-links a { color: var(--text-light); text-decoration: none; margin-left: 20px; font-family: 'Montserrat'; font-size: 13px; text-transform: uppercase; }
+
+        /* Hero Section */
+        .hero {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 2px solid var(--text-gold);
+            padding: 20px;
+        }
+        .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(3rem, 10vw, 6rem); color: var(--text-gold); margin-bottom: 10px; }
+        .hero p { font-family: 'Montserrat', sans-serif; font-size: 1.2rem; max-width: 800px; opacity: 0.8; }
+
+        /* Seksionet kryesore */
+        section { padding: 100px 15%; border-bottom: 1px solid var(--border-color); }
+        .section-label { font-family: 'Montserrat'; color: var(--text-gold); text-transform: uppercase; letter-spacing: 4px; font-size: 14px; margin-bottom: 20px; display: block; }
+        h2 { font-family: 'Cinzel', serif; font-size: 2.5rem; margin-bottom: 30px; color: #fff; }
+        
+        .large-text { font-size: 1.25rem; margin-bottom: 30px; text-align: justify; }
+        .column-text { columns: 2; column-gap: 50px; text-align: justify; }
+
+        /* Tabela e të Dhënave */
+        .data-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2px;
+            background: var(--border-color);
+            margin: 50px 0;
+            border: 1px solid var(--border-color);
+        }
+        .data-item { background: var(--primary-bg); padding: 30px; text-align: center; }
+        .data-item span { display: block; font-family: 'Montserrat'; font-size: 12px; color: var(--text-gold); text-transform: uppercase; margin-bottom: 10px; }
+        .data-item strong { font-family: 'Cinzel'; font-size: 2rem; color: #fff; }
+
+        /* Citat i madh */
+        .quote-block {
+            font-size: 2rem;
+            font-style: italic;
+            text-align: center;
+            padding: 80px 0;
+            color: var(--text-gold);
+            font-family: 'Cinzel', serif;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        footer { padding: 60px 10%; text-align: center; font-family: 'Montserrat'; font-size: 12px; opacity: 0.5; }
+
+        @media (max-width: 900px) {
+            section { padding: 60px 8%; }
+            .column-text { columns: 1; }
+            .hero h1 { font-size: 3.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">SALLAGRAZHDË</div>
+        <div class="nav-links">
+            <a href="#historia">Historia</a>
+            <a href="#gjeografia">Gjeografia</a>
+            <a href="#demografia">Demografia</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Sallagrazhdë</h1>
+        <p>Monografi e detajuar e vendbanimit në Komunën e Therandës</p>
+    </header>
+
+    <div class="data-grid">
+        <div class="data-item"><span>Popullsia (2024)</span><strong>947</strong></div>
+        <div class="data-item"><span>Lartësia</span><strong>491 m</strong></div>
+        <div class="data-item"><span>Etnia</span><strong>Shqiptare</strong></div>
+        <div class="data-item"><span>Shteti</span><strong>Kosovë</strong></div>
+    </div>
+
+    <section id="historia">
+        <span class="section-label">Origjina dhe Zhvillimi</span>
+        <h2>Historia e Vendbanimit</h2>
+        <p class="large-text">
+            Sallagrazhda (në shqip: Sallagrazhdë) përfaqëson një nga pikat më të qëndrueshme të banimit në rajonin e Therandës. E dokumentuar si një qendër me rëndësi lokale, ajo ka luajtur një rol kyç në ruajtjen e strukturës sociale dhe kulturore të zonës. 
+        </p>
+        <div class="column-text">
+            <p>
+                Gjatë historisë, ky vendbanim ka dëshmuar përpjekjet e vazhdueshme të popullatës shqiptare për të ruajtur identitetin dhe pronësinë mbi tokën. Pozita e saj në rrëzë të maleve e ka bërë atë një vend strategjik për mbrojtje dhe zhvillim blegtoral. 
+            </p>
+            <p>
+                Emri "Sallagrazhdë" mbart me vete jehonën e shekujve. Si pjesë administrative e komunës së Suva Rekës (Therandë), ky fshat ka qenë dëshmitar i të gjitha transformimeve politike dhe shoqërore që ka kaluar Republika e Kosovës, duke mbetur gjithmonë një vatër e pastër shqiptare. 
+            </p>
+        </div>
+    </section>
+
+    <div class="quote-block">
+        "Një komunitet homogjen, i lidhur fort me rrënjët e tij." 
+    </div>
+
+    <section id="gjeografia">
+        <span class="section-label">Pozicioni Hapësinor</span>
+        <h2>Gjeografia dhe Klima</h2>
+        <div class="column-text">
+            <p>
+                Nga pikëpamja gjeografike, Sallagrazhda ndodhet në një lartësi mesatare mbidetare prej 491 metrash (ekuivalente me 1,611 këmbë mbi nivelin e detit). Kjo lartësi përcakton jo vetëm klimën e fshatit, por edhe mënyrën e jetesës dhe llojet e kulturave bujqësore që kultivohen në këtë zonë. 
+            </p>
+            <p>
+                Shtrirja e saj në këtë kuotë lartësie ofron një panoramë të gjerë mbi fushën e Therandës, duke e bërë ajrin më të freskët dhe mjedisin më të shëndetshëm për banim. Relievi i thyer rrethues shton bukurinë natyrore dhe vlerën ekologjike të vendbanimit. 
+            </p>
+        </div>
+    </section>
+
+    <section id="demografia" style="background: #111;">
+        <span class="section-label">Analiza e Censusit</span>
+        <h2>Demografia e Vitit 2024</h2>
+        <p class="large-text">
+            Sipas të dhënave më të fundit zyrtare nga censusi i realizuar në vitin 2024, Sallagrazhda ka arritur në një popullsi prej 947 banorësh. 
+        </p>
+        <div class="column-text">
+            <p>
+                Karakteristika kryesore demografike e këtij fshati është homogjeniteti i plotë. Popullata përbëhet tërësisht nga shqiptarët, gjë që pasqyron një stabilitet etnik dhe kulturor të ruajtur me kujdes gjatë brezave. 
+            </p>
+            <p>
+                Numri prej 947 banorësh tregon për një komunitet kompakt, ku lidhjet familjare dhe fqinjësore janë tejet të forta. Kjo shifër përfaqëson vitalitetin e fshatit dhe dëshirën e njerëzve për të ndërtuar jetën dhe të ardhmen në vendlindjen e tyre, pavarësisht sfidave të kohës. 
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Sallagrazhda | Arkiva Digjitale e Historisë</p>
+        <p style="margin-top: 10px;">Burimi i të dhënave: Censusi 2024 & Arkiva Lokale </p>
+        <p style="margin-top: 20px; opacity: 0.3;">© 2026 Chatsallgrazhda. Nuk lejohet kopjimi pa referencë.</p>
+    </footer>
+
+</body>
+</html>
